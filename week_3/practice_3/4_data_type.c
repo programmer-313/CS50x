@@ -2,15 +2,16 @@
 #include <stdio.h>
 #include <string.h>
 
+// its the convention to name the new data types capitalized
 typedef struct
 {
     char *name;
     char *number;
-} person;
+} Person;
 
 int main(void)
 {
-    person people[4];
+    Person people[4];
     
     people[0].name = "Ahmed";
     people[0].number = "+1234567890";
