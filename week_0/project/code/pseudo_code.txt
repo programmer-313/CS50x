@@ -1,0 +1,30 @@
+the enemy cars would be moving from top to bottom
+
+can be randomly from one to 3 cars would spawning at a time. 
+
+hide the enemy car sprite
+
+create 4 clones at a time
+hide all clones
+is_new to true
+set initial score to 0
+
+
+when clone is created condition:
+create while true (forever loop):
+check if new is true:
+	wait randomly for 3 seconds.
+	switch the random costume for it
+	switch the random lane for it
+	set is new to false
+	show
+
+if clone has crossed the bottom line:	
+	hide
+	set is new to true
+	change score by 10
+else:
+	move clone down by 6px
+if clone touches main_car_sprite:
+	stop all loops
+

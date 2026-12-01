@@ -1,0 +1,37 @@
+sort1 uses: Bubble Sort
+
+How do you know?: I'm considering the user time as it excludes the I/O waitings and only calculates the computing
+time for the program. A Bubble Sort is having the upper bound time complexity of O(n^2) while its lower bound time
+complexity is linear and significantly lesser as compared to other algorithms. which is big_omega(n). Its for the
+reason that, it checks itself after the each iteration that if given array is properly sorted before running the
+next iteration. So, if the aray is already sorted then it would only run the 1 iteration and therefore, would
+runtime of O(n) for that case. This binary had the significantly higher average user time for reversed50000.txt and
+random50000.txt which was 4.819s and 5.463s respectively. But, it had the significantly lesser average user time for
+already sorted array (sorted50000.txt) which was 0.042s, and it was even lesser than user time of sort2 for
+sorted50000.txt, which has the average user time of 0.048s and sort2 binary is haivng merge sort algorithm. As we know
+than lower bound time complexity of Bubble Sort < lower bound time complexity of Merge Sort,
+    => big_omega(n) < big_omega(nlogn)
+Therefore, I concluded that, sort1 is having the Bubble Sort algorithm for sorting the given array.
+
+sort2 uses: Merge Sort
+
+How do you know?: I'm considering the user time as it excludes the I/O waitings and only calculates the computing
+time for the program. As Merge Sort is having much lesser time for upper bounds which is O(nlogn), but its also
+having the lower bound of big_omega(nlogn) (so, its having big_theta(nlogn)) so thats the tradeoff of using this
+algorithm when we compare it with Bubble Sort which is having linear time for lower bound big_omega(n). This binary
+ was having the runtime significantly lesser than the other 2. Such that, for random50000.txt, sorted50000.txt and
+reversed50000.txt this binary had the user time of 0.06s, 0.048s and 0.052s respectively. Also, the user time  of
+sorted50000.txt for this binary was 0.048s which was greater than the user time for sort1 for the same data which
+had the user time of 0.042s (sort1 is Bubble Sort). As we know that, lower bound of Merge Sort > lower bound of
+Bubble Sort. => big_omega(nlogn) > big_omega(n). Therefore, i concluded that, this binary is having Merge Sort
+Algorithm.
+
+sort3 uses: Selection Sort
+
+How do you know?: I'm considering the user time as it excludes the I/O waitings and only calculates the computing
+time for the program. As selection sort is having the quadratic time complexity, for both upper and lower bounds,
+which is O(n^2) and big_omega(n^2) and we can also say that its having same upper and lower bounds => big_theta(n^2).
+Therefore, this algorithm would be having the same and much higher time for random arrays as well as reversed and
+already sorted arrays. and this program "sort3" took the atmost same average time after testing it for each sample
+of random50000.txt, sorted50000.txt and reversed50000.txt which is 2.031s, 2.016s and 2.312s respectively. So, after
+also comparing it with other binaries, i concluded that this binary is having selection sort algorithm.
